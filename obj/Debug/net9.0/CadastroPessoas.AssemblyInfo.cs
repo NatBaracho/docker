@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CadastroPessoas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d01df71800b2fd3e9f8cb132b33a4df1cdc3097")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e07f981f6ffa6711b0babbc59dc2ee53f9c33cb6")]
 [assembly: System.Reflection.AssemblyProductAttribute("CadastroPessoas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CadastroPessoas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
